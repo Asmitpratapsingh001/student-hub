@@ -945,7 +945,7 @@
     if (timerRuntime.running) {
       document.title = `${formatted} • ${isStudy ? 'Focus' : 'Break'} | Student Hub`;
     } else {
-      document.title = 'Student Hub — Built by Asmit';
+      document.title = 'Student Hub by Asmit — Exam Tracker, Attendance & Study Planner';
     }
   }
 

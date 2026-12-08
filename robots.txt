@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asmitpratapsingh001.github.io/student-hub/sitemap.xml
