@@ -1,0 +1,204 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2b3448 #0e1118;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0e1118;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #2b3448;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #3f4c69;
+}
+
+body {
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(99, 102, 241, 0.08), transparent 36%),
+    radial-gradient(circle at 88% 85%, rgba(139, 92, 246, 0.06), transparent 34%);
+}
+
+.glass-card {
+  background: linear-gradient(180deg, rgba(20, 25, 37, 0.92) 0%, rgba(14, 17, 24, 0.94) 100%);
+  border: 1px solid rgba(148, 163, 184, 0.11);
+  box-shadow:
+    0 10px 30px -12px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.03);
+}
+
+/* Sidebar Nav States */
+.nav-btn {
+  color: #94a3b8;
+  border: 1px solid transparent;
+}
+
+.nav-btn:hover {
+  color: #f8fafc;
+  background-color: rgba(30, 38, 56, 0.65);
+}
+
+.nav-btn.active {
+  color: #ffffff;
+  background: linear-gradient(90deg, rgba(99, 102, 241, 0.2) 0%, rgba(99, 102, 241, 0.08) 100%);
+  border-color: rgba(99, 102, 241, 0.32);
+  box-shadow: 0 4px 16px -6px rgba(99, 102, 241, 0.35);
+}
+
+.nav-btn.active svg {
+  color: #818cf8;
+}
+
+/* Mobile Bottom Nav */
+.mobile-nav-btn {
+  color: #94a3b8;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.mobile-nav-btn.active {
+  color: #818cf8;
+  background-color: rgba(99, 102, 241, 0.12);
+}
+
+/* Task Type Filter Chips */
+.filter-chip {
+  padding: 0.4rem 0.85rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #94a3b8;
+  background-color: #0e1118;
+  border: 1px solid #1e293b;
+  transition: all 0.15s ease;
+}
+
+.filter-chip:hover {
+  color: #e2e8f0;
+  border-color: #334155;
+}
+
+.filter-chip.active {
+  color: #ffffff;
+  background-color: #4f46e5;
+  border-color: #6366f1;
+  box-shadow: 0 4px 14px -4px rgba(99, 102, 241, 0.5);
+}
+
+/* Note Tab Pills */
+.note-pill {
+  white-space: nowrap;
+  padding: 0.38rem 0.75rem;
+  border-radius: 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #94a3b8;
+  background-color: #090b10;
+  border: 1px solid #1e293b;
+  transition: all 0.15s ease;
+}
+
+.note-pill:hover {
+  color: #e2e8f0;
+  border-color: #334155;
+}
+
+.note-pill.active {
+  color: #e0e7ff;
+  background-color: rgba(99, 102, 241, 0.18);
+  border-color: rgba(99, 102, 241, 0.45);
+}
+
+/* Tab Panel Entrance */
+.tab-panel {
+  animation: panelFadeIn 0.18s ease-out;
+}
+
+@keyframes panelFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Toast Animation */
+@keyframes toastSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.toast-enter {
+  animation: toastSlideIn 0.2s ease-out forwards;
+}
+
+/* Tabular numbers for counters */
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Developer Credit Badge & Footer */
+.dev-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: #c7d2fe;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.16) 0%, rgba(139, 92, 246, 0.1) 100%);
+  border: 1px solid rgba(99, 102, 241, 0.28);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.dev-badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background-color: #818cf8;
+  box-shadow: 0 0 8px rgba(129, 140, 248, 0.85);
+}
+
+.social-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #94a3b8;
+  background-color: rgba(19, 23, 34, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+}
+
+.social-icon-link:hover {
+  color: #ffffff;
+  border-color: rgba(99, 102, 241, 0.45);
+  background-color: rgba(99, 102, 241, 0.14);
+  transform: translateY(-1px);
+}
